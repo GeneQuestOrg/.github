@@ -1,67 +1,75 @@
 # GeneQuest
 
-**Fibrous dysplasia first. Treatment path second. Open tools along the way.**
+**Fibrous dysplasia first. The treatment path second. Open tools the whole way.**
 
-[GeneQuest Foundation](https://genequest.org) is a Polish non-profit (KRS 0001211461). We started here because our family lives **fibrous dysplasia / McCune-Albright syndrome (FD/MAS)** — and we are building the network, knowledge, and research infrastructure to move from diagnosis toward **better treatment**, not just better information.
+[GeneQuest Foundation](https://genequest.org) is a Polish non-profit (KRS 0001211461) for families facing rare genetic disease. We began with the one our own family lives — **fibrous dysplasia / McCune–Albright syndrome (FD/MAS)** — and we build the knowledge, the community, and the research infrastructure to carry a rare disease from *diagnosis* toward *treatment*, not just toward better reading material.
 
-If we find a path that works for FD, we will help other rare-disease families walk a similar one. The architecture is designed to extend; the urgency is personal.
+Everything is designed to extend to other rare diseases. The urgency is personal.
 
 ---
 
 ## Why we exist
 
-In 2023 our son's diagnostic journey went through histopathology, conflicting opinions, and a treatment plan that pointed toward major surgery. A **GNAS genetic test** — ordered on our own initiative — corrected the diagnosis to FD. Expert clinicians in Poland, Italy, and the Netherlands confirmed that **observation, not resection**, was the right course for a child without pain or functional impairment.
+In 2023 our son's diagnostic journey ran through histopathology, conflicting expert opinions, and a plan that pointed toward major facial surgery. A **GNAS genetic test — which we ordered ourselves** — corrected the diagnosis to fibrous dysplasia. Clinicians in Poland, Italy, and the Netherlands then confirmed what the international consensus already said: for a child with no pain or functional impairment, the right course is **observation, not resection.**
 
-That path should not depend on luck, PubMed mining at 2 a.m., or knowing the right person in Olsztyn. We build GeneQuest so the next family has a map — and so we can reach the clinicians and researchers who can move FD therapy forward.
+We reached that answer because we had the resources, the language, and the stubbornness to keep looking. Most families have to trust the first plan they are given.
 
-> Rare diseases have a quiet weight. You don't build a monument to that — you build tools, community, and relationships with people who actually know the disease.
+> No child should wait for the right diagnosis because they didn't happen to have a programmer — or a researcher, or a translator — for a parent.
 
-[Read our story →](https://genequest.org/historia.html)
+The knowledge that spared our son already existed: in a published guideline, and in the heads of a few experts worldwide. It simply never reached the room where the decision was made. Closing that gap — between what is *known* and what *reaches the patient* — is the whole point of GeneQuest.
 
----
-
-## What we're doing now
-
-| Track | What | Why it matters |
-|-------|------|----------------|
-| **Families & clinicians** | [genequest.org](https://genequest.org) — FD/MAS portal in PL + EN | GNAS after suspicious histopathology. Surgery is not the default in children. Doctor database. Guidelines you can print and bring to an appointment. |
-| **Living guidelines** | [GeneGuidelines](https://github.com/GeneQuestOrg/GeneGuidelines) · [demo](https://geneguidelines.genequest.org) | PubMed watcher + clinician-reviewed updates. Parent decision trees + doctor review workflow. Complements [Orphanet](https://www.orpha.net) — we link to ground truth and add a living layer. |
-| **Research** | Research Canvas *(in development)* | Agentic workflows for rare-disease research: deterministic pipeline skeleton, AI blocks inside, full audit trail. First use case: **drug target prioritization for FD**. |
-
-We use AI seriously — not as a pitch deck word. One founder with domain knowledge and good AI tooling can ship what used to require a lab plus a dev shop. That productivity is how we turn contacts into collaborations and collaborations into hypotheses worth testing.
+[Read the full story →](https://genequest.org/historia.html)
 
 ---
 
-## Repositories
+## What we believe
 
-| Repo | Status | Notes |
-|------|--------|-------|
-| [**GeneGuidelines**](https://github.com/GeneQuestOrg/GeneGuidelines) | Active | CC-BY-4.0. Workflow engine + living clinical guidance. |
-| [**website**](https://github.com/GeneQuestOrg/website) | Private | Bilingual Astro site → [genequest.org](https://genequest.org) |
+Rare disease carries a quiet weight that doesn't ask for monuments. You answer it with **tools, community, and relationships with the handful of people who genuinely know the disease.**
+
+And the moment has changed. A single founder who knows one disease deeply, paired with serious AI tooling, can now build what used to take a lab and a software team. We treat AI as real infrastructure — not a pitch-deck word — because that leverage is how a small non-profit turns a contact into a collaboration, and a collaboration into a hypothesis worth testing. Everything clinical we make is **open source (CC-BY)**, so it outlives us and reaches diseases we will never get to ourselves.
+
+We would rather ship something honest and useful this year than promise a perfect institution in ten.
+
+---
+
+## What we're building
+
+| Track | What it is | Why it matters |
+|---|---|---|
+| **For families & clinicians** | [genequest.org](https://genequest.org) — an FD/MAS portal in Polish + English | What to do after a suspicious histopathology, why surgery isn't the default in children, a directory of doctors who have actually treated this disease, and guidance you can print and bring to the appointment. |
+| **Living guidelines** | [GeneGuidelines](https://github.com/GeneQuestOrg/GeneGuidelines) · [live demo](https://geneguidelines.genequest.org) | A PubMed watcher plus clinician-reviewed updates that keep a rare-disease guideline *moving* between the rare consensus revisions. Complements [Orphanet](https://www.orpha.net): we link to the ground truth and add the living layer on top. |
+| **Research** | Research Canvas *(in development)* | Agentic workflows for rare-disease research — a deterministic pipeline with AI inside each step and a full audit trail. First use case: **drug-target prioritization for FD.** |
+
+The numbers behind the urgency: PubMed indexes roughly **30 new rare-disease papers a day** across about **7,000 diseases**, and solid evidence takes a median of **~9 years** to reach a formal guideline. For a newly diagnosed family the failure mode isn't "I couldn't find the answer" — it's *"I didn't know there was a question to ask."*
 
 ---
 
 ## Research directions we care about
 
-These are hypotheses, not promises — but they shape what we build and who we talk to:
+Hypotheses, not promises — but they shape what we build and who we talk to:
 
-- Targeted approaches that block **aberrant GNAS signaling** without hitting healthy cells — a direction actively explored by leading bone-biology groups at major research universities
-- **Drug target prioritization** from literature + structured evidence, not ad-hoc reading lists
-- Models closer to human biology than mouse-only shortcuts (organoids, iPSC-derived systems)
-- Faster publication of **case studies and preprints** when the standard journal cycle is too slow for families making decisions now
+- Targeted approaches that silence **aberrant GNAS signaling** without harming healthy cells — a direction actively pursued by leading bone-biology groups, where animal-model progress is real and the open challenge is achieving specificity in humans.
+- **Drug-target prioritization** from the literature and structured evidence, instead of ad-hoc reading lists.
+- Models closer to human biology than mouse-only shortcuts (organoids, iPSC-derived systems).
+- **Faster publication** of case studies and preprints, when the standard journal cycle is too slow for families deciding now.
 
 ---
 
-## Collaborate
+## Get involved
 
-We are looking for clinicians, pathologists, and **researchers at universities and reference centers** working on FD/MAS, bone/endocrine genetics, or rare-disease drug discovery — and for developers who want to contribute to open tools with real clinical stakes.
+We are small on purpose and open by design — there is room for you here:
 
-- **Email:** [kontakt@genequest.org](mailto:kontakt@genequest.org)
-- **Foundation:** [About](https://genequest.org/o-fundacji.html) · [Research & tools](https://genequest.org/narzedzia.html) · [Doctors](https://genequest.org/lekarze.html)
+- **Clinicians & pathologists** — review the disease you know, rate the AI's proposed updates *useful / not useful*, or tell us where a directory is wrong. Minutes of your time change what the next family is told.
+- **Researchers** — pilot the tools on a disease you study, or simply tell us where our thinking is naive. We're looking for collaborators in FD/MAS, bone & endocrine genetics, and rare-disease drug discovery.
+- **Developers** — the engine and the guidelines app are open source. Issues and PRs are welcome.
+- **Supporters & sponsors** — backing widens disease coverage, the specialist directory, and the research we can take on. A registered non-profit means your support is accountable.
+
+**Reach us:** [kontakt@genequest.org](mailto:kontakt@genequest.org)
+**More:** [About the foundation](https://genequest.org/o-fundacji.html) · [Research & tools](https://genequest.org/narzedzia.html) · [Find a doctor](https://genequest.org/lekarze.html)
 
 ---
 
 <p align="center">
-  <sub>Fundacja GeneQuest · Zielona Góra, Poland · Registered December 2025</sub><br />
+  <sub><strong>Fundacja GeneQuest</strong> · Zielona Góra, Poland · registered December 2025</sub><br />
   <sub>Starting with FD. Building toward treatment. Opening the path for others.</sub>
 </p>
