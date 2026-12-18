@@ -10,7 +10,7 @@ Everything is designed to extend to other rare diseases. The urgency is personal
 
 ## Why we exist
 
-In 2023 our son's diagnostic journey ran through histopathology, conflicting expert opinions, and a plan that pointed toward major facial surgery. A **GNAS genetic test — which we ordered ourselves** — corrected the diagnosis to fibrous dysplasia. Clinicians in Poland, Italy, and the Netherlands then confirmed what the international consensus already said: for a child with no pain or functional impairment, the right course is **observation, not resection.**
+In 2023 our son's diagnostic journey ran through histopathology, conflicting expert opinions, and a plan that pointed toward major facial surgery. A **GNAS genetic test — which we ordered ourselves** — corrected the diagnosis to fibrous dysplasia. Clinicians in Poland, Italy, and the Netherlands then recommended **active observation rather than surgery** — an approach commonly favored under the international consensus for stable, asymptomatic craniofacial FD in children, guided by an experienced specialist team.
 
 We reached that answer because we had the resources, the language, and the stubbornness to keep looking. Most families have to trust the first plan they are given.
 
@@ -18,7 +18,7 @@ We reached that answer because we had the resources, the language, and the stubb
 
 The knowledge that spared our son already existed: in a published guideline, and in the heads of a few experts worldwide. It simply never reached the room where the decision was made. Closing that gap — between what is *known* and what *reaches the patient* — is the whole point of GeneQuest.
 
-[Read the full story →](https://genequest.org/historia.html)
+[Read the full story →](https://genequest.org/en/about/#story)
 
 ---
 
@@ -36,11 +36,11 @@ We would rather ship something honest and useful this year than promise a perfec
 
 | Track | What it is | Why it matters |
 |---|---|---|
-| **For families & clinicians** | [genequest.org](https://genequest.org) — an FD/MAS portal in Polish + English | What to do after a suspicious histopathology, why surgery isn't the default in children, a directory of doctors who have actually treated this disease, and guidance you can print and bring to the appointment. |
-| **Living guidelines** | [GeneGuidelines](https://github.com/GeneQuestOrg/GeneGuidelines) · [live demo](https://geneguidelines.genequest.org) | A PubMed watcher plus clinician-reviewed updates that keep a rare-disease guideline *moving* between the rare consensus revisions. Complements [Orphanet](https://www.orpha.net): we link to the ground truth and add the living layer on top. |
-| **Research** | Research Canvas *(in development)* | Agentic workflows for rare-disease research — a deterministic pipeline with AI inside each step and a full audit trail. First use case: **drug-target prioritization for FD.** |
+| **For families & clinicians** | [genequest.org](https://genequest.org) — an FD/MAS portal in Polish + English | What to know about biopsy and GNAS testing, when monitoring vs. treatment is considered, a directory built from public sources, and 11 peer-reviewed references you can print for an appointment. |
+| **Living guidelines** | [GeneGuidelines](https://github.com/GeneQuestOrg/GeneGuidelines) · [live demo](https://geneguidelines.genequest.org) | AI-drafted guideline summaries anchored to PubMed sources and a PubMed watcher proposing updates that clinicians can rate and flag (no clinician has formally reviewed or endorsed the platform yet). Complements [Orphanet](https://www.orpha.net) by distinguishing official consensus documents from AI-generated drafts. |
+| **Computational research** | [Gsα in silico program](https://genequest.org/en/research/) | Preliminary, unpublished computational analyses of mutant Gsα (`R201C` and `R201H`) across public PDB structures and UniProt sequences, forming five testable hypotheses awaiting laboratory validation. |
 
-The numbers behind the urgency: PubMed indexes roughly **30 new rare-disease papers a day** across about **7,000 diseases**, and solid evidence takes a median of **~9 years** to reach a formal guideline. For a newly diagnosed family the failure mode isn't "I couldn't find the answer" — it's *"I didn't know there was a question to ask."*
+The scale of the gap: roughly **7,000 rare diseases** are cataloged in OMIM and Orphanet, with thousands of new papers indexed across them each year, and in a 2025 analysis of 57 US surgical society guidelines ([Berg et al., *Surgery* 2025](https://pubmed.ncbi.nlm.nih.gov/39592333/)), the median lag from supporting publication to guideline publication was **9 years** (IQR 5–14). For a newly diagnosed family the failure mode isn't "I couldn't find the answer" — it's *"I didn't know there was a question to ask."*
 
 ---
 
@@ -65,7 +65,7 @@ We are small on purpose and open by design — there is room for you here:
 - **Supporters & sponsors** — backing widens disease coverage, the specialist directory, and the research we can take on. A registered non-profit means your support is accountable.
 
 **Reach us:** [kontakt@genequest.org](mailto:kontakt@genequest.org)
-**More:** [About the foundation](https://genequest.org/o-fundacji.html) · [Research & tools](https://genequest.org/narzedzia.html) · [Find a doctor](https://genequest.org/lekarze.html)
+**More:** [About the foundation](https://genequest.org/en/about/) · [Research & tools](https://genequest.org/en/research/) · [FD/MAS overview](https://genequest.org/en/fd/)
 
 ---
 
